@@ -5,7 +5,7 @@ Sejak 28 Okt 2026 (KO-14, ACC owner 27 Okt 2026) domain ini **bukan lagi hub/por
 `index.html` hanya sisa versi hub lama dan tidak tampil ke pengunjung selama `_redirects` aktif.
 
 ## Infrastruktur
-* **Folder lokal:** `C:\Users\GEEKOM A8\Documents\Apps\alfin-zone-id`
+* **Folder lokal:** `C:\Users\GEEKOM A8\Documents\Apps\Alfindigital\alfin-zone-id`
 * **Hosting:** Cloudflare Pages (project `alfin-zone`), default `https://alfin-zone.pages.dev`
 * **DNS:** [Zone.ID](https://my.zone.id), CNAME `@` -> `alfin-zone.pages.dev`
 
