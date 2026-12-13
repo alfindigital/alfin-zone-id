@@ -1,11 +1,11 @@
 # alfin.zone.id — pengalih ke alfindigital.com
 
-Sejak 28 Okt 2026 (KO-14, ACC owner 27 Okt 2026) domain ini **bukan lagi hub/portofolio**. Semua alamat dialihkan permanen (301) ke `https://alfindigital.com/` lewat `_redirects`. Portofolio aktif ada di `https://porto.alfindigital.com` (repo `Apps/Alfindigital`).
+Sejak 28 Okt 2026 (KO-14, ACC owner 27 Okt 2026) domain ini **bukan lagi hub/portofolio**. Semua alamat dialihkan permanen (301) ke `https://alfindigital.com/` lewat `_redirects`. Portofolio aktif ada di `https://porto.alfindigital.com` (repo `porto/alfindigital`).
 
 `index.html` hanya sisa versi hub lama dan tidak tampil ke pengunjung selama `_redirects` aktif.
 
 ## Infrastruktur
-* **Folder lokal:** `C:\Users\GEEKOM A8\Documents\Apps\Alfindigital\alfin-zone-id`
+* **Folder lokal:** `C:\Users\GEEKOM A8\Documents\porto\alfindigital\alfin-zone-id`
 * **Hosting:** Cloudflare Pages (project `alfin-zone`), default `https://alfin-zone.pages.dev`
 * **DNS:** [Zone.ID](https://my.zone.id), CNAME `@` -> `alfin-zone.pages.dev`
 
