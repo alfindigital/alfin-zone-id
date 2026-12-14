@@ -1,6 +1,6 @@
-# alfin.zone.id — pengalih ke alfindigital.cv
+# alfin.zone.id — pengalih ke alfin.ai.id
 
-Sejak 14 Des 2026 (ACC owner) semua alamat `alfin.zone.id` dialihkan permanen (301) ke `https://alfindigital.cv/` lewat `public/_redirects` (sebelumnya ke `alfindigital.com`). Rumah CV dan portofolio utama ada di `https://alfindigital.cv/` (repo `porto/alfindigital-cv`).
+Sejak 14 Des 2026 (ACC owner) semua alamat `alfin.zone.id` dialihkan permanen (301) ke `https://alfin.ai.id/` lewat `public/_redirects`. Rumah CV dan portofolio utama ada di `https://alfin.ai.id/` (kode sumber di repo `porto/alfindigital-cv`).
 
 `index.html` di root hanya sisa versi hub lama dan tidak ikut dipublikasikan ke Cloudflare Pages.
 
