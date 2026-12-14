@@ -1,15 +1,16 @@
-# alfin.zone.id — pengalih ke alfindigital.com
+# alfin.zone.id — pengalih ke alfindigital.cv
 
-Sejak 28 Okt 2026 (KO-14, ACC owner 27 Okt 2026) domain ini **bukan lagi hub/portofolio**. Semua alamat dialihkan permanen (301) ke `https://alfindigital.com/` lewat `_redirects`. Portofolio aktif ada di `https://porto.alfindigital.com` (repo `porto/porto-alfindigital-com`).
+Sejak 14 Des 2026 (ACC owner) semua alamat `alfin.zone.id` dialihkan permanen (301) ke `https://alfindigital.cv/` lewat `public/_redirects` (sebelumnya ke `alfindigital.com`). Rumah CV dan portofolio utama ada di `https://alfindigital.cv/` (repo `porto/alfindigital-cv`).
 
-`index.html` hanya sisa versi hub lama dan tidak tampil ke pengunjung selama `_redirects` aktif.
+`index.html` di root hanya sisa versi hub lama dan tidak ikut dipublikasikan ke Cloudflare Pages.
 
 ## Infrastruktur
 * **Folder lokal:** `C:\Users\GEEKOM A8\Documents\porto\alfin-zone-id`
+* **Folder publikasi:** `public/` (hanya `_redirects`, `_headers`, `robots.txt` agar file repo internal tidak ikut terunggah)
 * **Hosting:** Cloudflare Pages (project `alfin-zone`), default `https://alfin-zone.pages.dev`
 * **DNS:** [Zone.ID](https://my.zone.id), CNAME `@` -> `alfin-zone.pages.dev`
 
 ## Ubah tujuan pengalihan
-1. Edit `_redirects`.
-2. `npx wrangler pages deploy . --project-name alfin-zone`
+1. Edit `public/_redirects` (dan samakan `_redirects` di root).
+2. `npx wrangler pages deploy public --project-name alfin-zone`
 3. Cek: `curl -sI https://alfin.zone.id/` harus `301` dengan `location` yang baru.
